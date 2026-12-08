@@ -1,0 +1,38 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "quick-arch"
+version = "0.1.0"
+description = "QuickArch: biblioteca do NAS4All, busca evolutiva de arquiteturas de CNN para classificação de imagens em hardware convencional"
+readme = "README.md"
+requires-python = ">=3.10"
+license = "MIT"
+license-files = ["LICENSE"]
+authors = [
+    { name = "Sarah Ribeiro Lisboa Carneiro" },
+    { name = "Laura Silva de Assis" },
+]
+keywords = ["neural architecture search", "NAS", "genetic algorithm", "CNN", "image classification", "pytorch"]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "Operating System :: OS Independent",
+    "Intended Audience :: Science/Research",
+    "Topic :: Scientific/Engineering :: Artificial Intelligence",
+]
+dependencies = [
+    "torch>=2.0",
+    "torchvision>=0.15",
+    "numpy>=1.23",
+    "pandas>=1.5",
+]
+
+[project.urls]
+Repository = "https://github.com/[USUARIO]/quick-arch"
+
+[project.scripts]
+quick-arch = "quick_arch.cli:main"
+
+[tool.setuptools]
+packages = ["quick_arch"]
