@@ -29,7 +29,7 @@ dependencies = [
 ]
 
 [project.urls]
-Repository = "https://github.com/[USUARIO]/quick-arch"
+Repository = "https://github.com/carneirosarah/quick_arch.git"
 
 [project.scripts]
 quick-arch = "quick_arch.cli:main"
