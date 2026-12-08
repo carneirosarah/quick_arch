@@ -16,13 +16,13 @@ Requer Python 3.10 ou superior. Recomenda-se instalar antes a versão do
 [PyTorch](https://pytorch.org/get-started/locally/) adequada à sua GPU.
 
 ```bash
-pip install git+https://github.com/[USUARIO]/quick-arch
+pip install git+https://github.com/carneirosarah/quick_arch.git
 ```
 
 ou, a partir de uma cópia local do repositório:
 
 ```bash
-git clone https://github.com/[USUARIO]/quick-arch
+git clone https://github.com/carneirosarah/quick_arch.git
 cd quick-arch
 pip install -e .
 ```
